@@ -1,6 +1,6 @@
 **# Olá, eu sou o Lucas Cabral 👋
 
-Sênior Full-Stack Developer & Systems Architect focado em construir soluções SaaS robustas, escaláveis e resilientes para o mercado corporativo. Fundador da **Zodware**, onde transformo regras de negócio complexas em software de alta performance.
+Sênior Full-Stack Developer & Systems Architect focado em construir soluções robustas, escaláveis e resilientes para o mercado corporativo.
 
 ---
 
@@ -45,9 +45,3 @@ Sênior Full-Stack Developer & Systems Architect focado em construir soluções 
 
 Para visualizar meu ritmo de código e histórico de entregas, sinta-se à vontade para conferir o gráfico de contribuições logo abaixo no meu perfil (com a exibição de atividades privadas ativada).
 
----
-
-### 📫 Conecte-se comigo
-
-- 💼 **Business:** [Seu Link do LinkedIn ou Site da Zodware]
-- 📍 **Localização:** Campo Grande - MS, Brasil******
