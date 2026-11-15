@@ -43,5 +43,3 @@ Sênior Full-Stack Developer & Systems Architect focado em construir soluções 
 
 *Nota: Grande parte do meu desenvolvimento diário, commmit rate e arquitetura de sistemas ocorre em repositórios privados de nível enterprise e ambientes controlados de produção.*
 
-Para visualizar meu ritmo de código e histórico de entregas, sinta-se à vontade para conferir o gráfico de contribuições logo abaixo no meu perfil (com a exibição de atividades privadas ativada).
-
