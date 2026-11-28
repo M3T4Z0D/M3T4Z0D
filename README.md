@@ -9,7 +9,7 @@ CTO [@enftechsolutions](https://cmeos.com.br) • Analista de Sistemas & Estrutu
 
 Desenvolvedor Full Stack com **7+ anos de experiência** construindo sistemas web críticos em produção — com atuação forte em **sistemas públicos governamentais/municipais** (gestão do sistema **ITBIe** em múltiplas capitais e histórico no **Detran-MS**), arquiteturas **SaaS multi-tenant** (PostgreSQL RLS) e **engenharia AI-First**.
 
-- **AI-First Engineering & Harness:** Criação de *Agent Skills* (`SKILL.md`), servidores MCP, verificadores estáticos determinísticos e pipelines com agentes de código (Claude Code, Antigravity, Codex) sob TDD e revisão rigorosa de diff.
+- **AI-First Engineering & Harness:** Criação de *Agent Skills* (`SKILL.md`), servidores MCP, verificadores estáticos determinísticos e pipelines diários com agentes de código (**Antigravity**, Claude Code e Codex) sob TDD e revisão rigorosa de diff.
 - **Infraestrutura Corporativa de LLMs:** Implantação de inferência local em nuvem (Ollama / Qwen 30B + Open WebUI + Keycloak SSO), roteamento híbrido com APIs em nuvem e observabilidade (Langfuse).
 - **Arquitetura & Segurança:** APIs REST *Contract-First*, isolamento multi-tenant (RLS), RBAC/JWT/OIDC, otimização de bancos relacionais e esteiras CI/CD.
 
@@ -19,7 +19,7 @@ Desenvolvedor Full Stack com **7+ anos de experiência** construindo sistemas we
 
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
-| **[`M3T4Z0D/skills`](https://github.com/M3T4Z0D/skills)** | Harness open-source com 6 *Agent Skills* de produção e scanner estático determinístico (`npx skills@latest add M3T4Z0D/skills`). | `SKILL.md` • `Python` • `MCP` |
+| **[`M3T4Z0D/skills`](https://github.com/M3T4Z0D/skills)** | Harness open-source agnóstico com 6 *Agent Skills* de produção e scanner estático determinístico (`npx skills@latest add M3T4Z0D/skills`). | `SKILL.md` • `Python` • `MCP` |
 | **[`M3T4Z0D/Nicontrol`](https://github.com/M3T4Z0D/Nicontrol)** | Central de controle nativa em Rust para notebooks Nitro no Linux (curvas de ventoinha, perfis de energia e telemetria). | `Rust` • `egui` • `Linux` |
 | **[`CME.OS`](https://cmeos.com.br)** | Plataforma SaaS em produção para gestão e rastreabilidade hospitalar com 90+ APIs REST e isolamento multi-tenant via RLS. | `Java 21` • `React 19` • `PostgreSQL` • `AWS` |
 
@@ -28,6 +28,7 @@ Desenvolvedor Full Stack com **7+ anos de experiência** construindo sistemas we
 ### Stack Principal
 
 **AI Engineering & LLMs:**  
+![Antigravity](https://img.shields.io/badge/Antigravity-0ea5e9?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-18181b?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-0f4c5c?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
