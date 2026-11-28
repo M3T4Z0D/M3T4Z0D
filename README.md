@@ -41,5 +41,5 @@ Sênior Full-Stack Developer & Systems Architect focado em construir soluções 
 
 ### 📈 Atividade no GitHub
 
-*Nota: Grande parte do meu desenvolvimento diário, commmit rate e arquitetura de sistemas ocorre em repositórios privados de nível enterprise e ambientes controlados de produção.*
+*Nota: Grande parte do meu desenvolvimento diário, commit rate e arquitetura de sistemas ocorre em repositórios privados de nível enterprise e ambientes controlados de produção.*
 
