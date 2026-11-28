@@ -1,4 +1,4 @@
-**# Olá, eu sou o Lucas Cabral 👋
+# Olá, eu sou o Lucas Cabral 👋
 
 Sênior Full-Stack Developer & Systems Architect focado em construir soluções robustas, escaláveis e resilientes para o mercado corporativo.
 
